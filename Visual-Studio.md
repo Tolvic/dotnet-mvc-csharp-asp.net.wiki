@@ -1,0 +1,1 @@
+Visual Studio is the professional IDE (Integrated Development Environment) of choice for many .NET developers. It's created by Microsoft, who also makes the .NET framework as well as the C# programming language
