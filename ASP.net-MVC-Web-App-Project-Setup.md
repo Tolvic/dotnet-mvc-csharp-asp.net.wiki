@@ -17,7 +17,7 @@ A template web project with MVC architecture has now been created.
 
 
 ## Next Steps
-* Set up unit tests using NUnit
+* [Set up unit tests using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
 
 ## Further Reading 
 * Core Files
