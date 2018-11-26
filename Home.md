@@ -1,7 +1,7 @@
 Project Setup
 
 Project Setup
-* [ASP.net web app MVC](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP-dotnet-MVC-Web-App-Project-Setup.md)
+* [ASP.net web app MVC](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP-dotnet-MVC-Web-App-Project-Setup)
 * unit tests with NUnit
 * Database Integration
 
