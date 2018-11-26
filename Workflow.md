@@ -1,5 +1,5 @@
-## [Our Stand Ups](https://github.com/aimeecraig/acebook-brogrammers/wiki/Stand-Ups)
-## [Our Retros](https://github.com/aimeecraig/acebook-brogrammers/wiki/Retros)
+## [Our Stand Ups](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Stand-Ups)
+## [Our Retros](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Retros)
 
 # Daily schedule
 9:45 - 10am standup
@@ -8,20 +8,20 @@
 
 5:00 - 5:30 code review and merge
 
-5:30 - retro 
+5:30 - retro
 
 5:30 of last day of sprint - sprint review
 
 
 # Sprint Process
-2 day sprints. 
+2 day sprints.
 
 Pairs change daily and we will discuss best pairs for the day in the morning standup
 
 * Planning session
   * Review backlog
   * Decompose user stories
-    * Task complexity 
+    * Task complexity
     * Agree acceptance criteria
   * Assign tasks to sprint
 * Dev stage:
@@ -35,4 +35,4 @@ Pairs change daily and we will discuss best pairs for the day in the morning sta
 * Sprint Retro
 
 ## Branch naming convention
-Branches should be named the feature that is being worked on. 
+Branches should be named the feature that is being worked on.
