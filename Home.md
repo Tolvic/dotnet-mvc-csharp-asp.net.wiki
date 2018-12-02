@@ -1,7 +1,8 @@
 Project Setup
 * [ASP.net web app MVC](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
 * [Unit tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
-* Database Integration
+* [Database Integration](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Database-Set-Up)
+* Testing environment for unit tests that have database interactions
 
 Testing
 * Unit Tests
