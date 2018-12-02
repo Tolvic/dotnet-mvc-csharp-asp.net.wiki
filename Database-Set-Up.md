@@ -101,5 +101,31 @@ namespace Project.Models
 
 Add each of your tables to the ProjectContext function as shown above with posts and users.
 
-# Create class model
+# Create Data Models
+For each of your tables, you will need a corresponding class in your models directory. 
+
+An Entity Framework model stores the details about how application classes and properties map to database tables and columns. 
+
+Ensure each table has a corresponding model as below:
+
+```csharp
+using System;
+namespace Project.Models
+{
+    public class Post
+    {
+        public long id { get; set; }
+        public string content { get; set; }
+    }
+}
+```
+Each column in the table should be listed as class properties as id and content are above.
+
+note: The ID property will become the primary key column of the database table that corresponds to this class. By default, Entity Framework interprets a property that's named ID or classname ID as the primary key.
+
+
 # Run DB Migration Commands
+
+
+# Useful Resources
+* [Get started with Entity Framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
