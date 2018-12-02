@@ -62,7 +62,7 @@ dotnet sln add ./ProjectName.Tests/ProjectName.Tests.csproj
 * Database Set up
 
 ## Previous Steps
-(Setting up a ASP.net project)[https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup]
+* [Setting up a ASP.net project](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
 
 ## Further Reading 
 * [Set up unit tests using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
