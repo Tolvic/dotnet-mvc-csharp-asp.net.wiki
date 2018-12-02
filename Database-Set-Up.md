@@ -61,22 +61,6 @@ Ensure that appsettings.json contains a connection string as shown below replaci
 }
 ```
 
-# Add Connection Initialisation to Startup
-Add the connection to the ConfigurationServices in startup.cs ensuring to change the <ProjectContext> generic to a a context relevant to your project.
-
-```csharp
-public void ConfigureServices(IServiceCollection services)
-        {
-                // Add framework services.
-                services.AddDbContext<ProjectContext>(options => options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection")));
-                services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_1);
-
-            services.AddDistributedMemoryCache();
-
-            services.AddSession();
-        }
-```
-
 # Create a Context Model
 The context model coordinates Entity Framework functionality for a given data model
 
@@ -100,6 +84,23 @@ namespace Project.Models
 ```
 
 Add each of your tables to the ProjectContext function as shown above with posts and users.
+
+
+# Add Connection Initialisation to Startup
+Add the connection to the ConfigurationServices in startup.cs ensuring to change the <ProjectContext> generic to a a context relevant to your project.
+
+```csharp
+public void ConfigureServices(IServiceCollection services)
+        {
+                // Add framework services.
+                services.AddDbContext<ProjectContext>(options => options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection")));
+                services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_1);
+
+            services.AddDistributedMemoryCache();
+
+            services.AddSession();
+        }
+```
 
 # Create Data Models
 For each of your tables, you will need a corresponding class in your models directory. 
