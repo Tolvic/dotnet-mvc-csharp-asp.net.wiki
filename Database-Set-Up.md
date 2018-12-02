@@ -162,7 +162,14 @@ Apply the migration to the database using the same update command as before.
 dotnet ef database update
 ```
 
-# Useful Resources
-* [Get started with Entity Framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
+#Further Information
+## Next Steps
+* Database Set up
 
+## Previous Steps
+* [Setting Up Unit Tests Using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
+
+## Useful Resources
+* [Get started with Entity Framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
+* [Entity Framework Database Migrations](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/)
 * [Joins with Entity Framework](https://docs.microsoft.com/en-us/ef/core/modeling/relationships)
