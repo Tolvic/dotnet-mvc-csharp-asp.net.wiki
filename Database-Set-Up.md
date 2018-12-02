@@ -102,10 +102,11 @@ public void ConfigureServices(IServiceCollection services)
         }
 ```
 
-You will also need to add the entity framework namespace to the top of the file:
+You will also need to add the Entity Framework and your database context class namespaces to the top of the file:
 
 ```csharp 
 using Microsoft.EntityFrameworkCore;
+using ProjectName.Models;
 ``` 
 # Create Data Models
 For each of your tables, you will need a corresponding class in your models directory. 
