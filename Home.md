@@ -3,6 +3,12 @@ Project Setup
 * [Unit tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
 * Database Integration
 
+Testing
+* Unit Tests
+    * NUnit Set up
+    * Writing unit Tests with NUnit
+
+
 Using Visual Studio
 
 [Core Concepts](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Core-Concepts)
