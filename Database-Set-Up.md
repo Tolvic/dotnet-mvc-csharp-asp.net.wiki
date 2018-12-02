@@ -77,6 +77,29 @@ public void ConfigureServices(IServiceCollection services)
         }
 ```
 
-# Create a context model
+# Create a Context Model
+The context model coordinates Entity Framework functionality for a given data model
+
+Create a model called ProjectContext.cs replacing project with your project name or something more relevant.
+
+Add the following code to that class:
+
+```csharp
+using Microsoft.EntityFrameworkCore;
+namespace Project.Models
+{
+    public class ProjectContext : DbContext
+    {
+        public ProjectContext(DbContextOptions<ProjectContext> options) : base(options)
+        {
+        }
+        public DbSet<Post> posts { get; set; }
+        public DbSet<User> users { get; set; }
+    }
+}
+```
+
+Add each of your tables to the ProjectContext function as shown above with posts and users.
+
 # Create class model
 # Run DB Migration Commands
