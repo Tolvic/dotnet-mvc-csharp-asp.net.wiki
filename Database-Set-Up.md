@@ -125,7 +125,44 @@ note: The ID property will become the primary key column of the database table t
 
 
 # Run DB Migration Commands
+The Entity Framework Migrations feature allows you to automatically set up databases as set out in the data models but also allows easy set up of databases when working locally. 
 
+After you've defined your initial model, it's time to create the database. To add an initial migration, run the following command.
+
+```bash
+dotnet ef migrations add InitialCreate
+```
+
+Three files are added to your project under the Migrations directory:
+
+* 00000000000000_InitialCreate.cs--The main migrations file. Contains the operations necessary to apply the migration (in Up()) and to revert it (in Down()).
+* 00000000000000_InitialCreate.Designer.cs--The migrations metadata file. Contains information used by EF.
+* MyContextModelSnapshot.cs--A snapshot of your current model. Used to determine what changed when adding the next migration.
+
+Next, apply the migration to the database to create the schema.
+
+```bash
+dotnet ef database update
+```
+
+The necessary tables and their schemas as set out within the data models should now be set up.
+
+## Updating Migrations
+After making changes to your EF Core model, the database schema might be out of sync. To bring it up to date, add another migration. The migration name can be used like a commit message in a version control system. For example, you might choose a name like AddProductReviews if the change is a new entity class for reviews.
+
+```bash
+dotnet ef migrations add AddProductReviews
+```
+
+Once the migration is scaffolded (code generated for it), review the code for accuracy and add, remove or modify any operations required to apply it correctly. A more detailed explanation of how to do this can be found [here](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/#customize-migration-code).
+
+Apply the migration to the database using the same update command as before.
+
+```bash
+dotnet ef database update
+```
 
 # Useful Resources
 * [Get started with Entity Framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
+
+* [Joins with Entity Framework](https://docs.microsoft.com/en-us/ef/core/modeling/relationships)
