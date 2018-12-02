@@ -60,8 +60,9 @@ dotnet sln add ./ProjectName.Tests/ProjectName.Tests.csproj
 
 When you open the root solution, you should now see your project and test project in the solution panel of Visual Studio.
 
+# Further Information
 ## Next Steps
-* Database Set up
+* [Database Set up](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Database-Set-Up)
 
 ## Previous Steps
 * [Setting up a ASP.net project](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
