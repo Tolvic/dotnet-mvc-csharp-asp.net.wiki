@@ -162,9 +162,9 @@ Apply the migration to the database using the same update command as before.
 dotnet ef database update
 ```
 
-#Further Information
+# Further Information
 ## Next Steps
-* Database Set up
+* Set up Testing Environment for unit tests that have database interacation
 
 ## Previous Steps
 * [Setting Up Unit Tests Using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
