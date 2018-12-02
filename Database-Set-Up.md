@@ -39,9 +39,9 @@ Once you have PostgreSQL installed, follow these instructions to set up database
 ```
 psql
 ```
-2. Create the acebook database
+2. Create the database
 ```
-CREATE DATABASE acebook;
+CREATE DATABASE databaseName;
 ```
 
 # Add Connection String to appsettings
