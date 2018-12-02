@@ -30,7 +30,7 @@ The dotnet new command creates a test project that uses NUnit as the test librar
 
 The test project requires other packages to create and run unit tests. dotnet new in the previous step added the Microsoft test SDK, the NUnit test framework, and the NUnit test adapter.
 
-4. Add the main project class library as another dependency to the test project. Use the dotnet add reference command:
+4. Add the main project class library as another dependency to the test project. While in the Test directory use the dotnet add reference command:
 
 ```
 dotnet add reference ../ProjectName/ProjectName.csproj
