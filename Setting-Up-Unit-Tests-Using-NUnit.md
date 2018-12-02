@@ -58,6 +58,8 @@ dotnet sln add ./ProjectName.Tests/ProjectName.Tests.csproj
 
 6. Rename the UnitTest1.cs file to ProjectName_ClassNameShould.cs
 
+When you open the root solution, you should now see your project and test project in the solution panel of Visual Studio.
+
 ## Next Steps
 * Database Set up
 
