@@ -58,4 +58,16 @@ dotnet sln add ./ProjectName.Tests/ProjectName.Tests.csproj
 
 6. Rename the UnitTest1.cs file to ProjectName_ClassNameShould.cs
 
+## Next Steps
+* Database Set up
+
+## Previous Steps
+(Setting up a ASP.net project)[https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup]
+
+## Further Reading 
+* [Set up unit tests using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
+
+
+## Useful Resources
+* [NUnit Documentation](https://github.com/nunit/docs/wiki)
 
