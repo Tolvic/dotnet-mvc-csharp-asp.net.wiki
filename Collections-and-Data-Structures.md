@@ -35,15 +35,53 @@ The immutable collection classes in the System.Collections.Immutable namespace (
 
 ## Array
 Arrays are a fixed size collection that you can change the value stored at a given index.
+
+### Initialisation
+```csharp
+int[] scores = new int[4];
+
+// or
+
+int[] scores = new int[] { 97, 92, 81, 60 };
+```
+Note that the first method of initialising an array will be an array of four 0's.
+
+### Adding Elements
+The nature of arrays is that their length is immutable. You can't add or delete any of the array items. You can however set an element's value.
+
+```csharp
+int[] scores = new int[4];
+scores[0] = 97;
+scores[1] = 92;
+scores[2] = 81;
+scores[3] = 60;
+```
+
+### Accessing Elements
 ```csharp
 int[] scores = new int[] { 97, 92, 81, 60 };
+
+scores[0]; //returns 97
+scores[1]; //returns 92
+scores[2]; //returns 81
+scores[3]; //returns 60
+```
+
+### Removing Elements
+The nature of arrays is that their length is immutable. You can't add or delete any of the array items. You can however set an elements value to 0 or "". 
+
+```csharp
+int[] scores = new int[] { 97, 92, 81, 60 };
+
+scores[1] = 0;
+
 ```
 
 # Namespace: System.Collections.Generic
 ## Dictionary
 Represents a collection of key/value pairs that are organized based on the key.
 
-### Initialisation and adding elements
+### Initialisation
 ```csharp
 IDictionary<int, string> dict = new Dictionary<int, string>();
 
@@ -68,7 +106,7 @@ dict.Add(3,"Three");
 ### Accessing Elements
 ```csharp
 Console.WriteLine(dict[1]); //returns One
-Console.WriteLine(dict[2]); // returns Two
+Console.WriteLine(dict[2]); //returns Two
 ````
 
 ### Removing Elements
@@ -79,6 +117,7 @@ dict.Remove(1); // removes the item which has 1 as a key
 ## List
 Represents a list of objects that can be accessed by index. Provides methods to search, sort, and modify lists.
 
+### Initialisation
 ```csharp
 var salmons = new List<string> { "chinook", "coho", "pink", "sockeye" };  
 
@@ -90,3 +129,7 @@ salmons.Add("coho");
 salmons.Add("pink");  
 salmons.Add("sockeye");  
 ```
+
+### Adding Elements
+### Accessing Elements
+### Removing Elements
