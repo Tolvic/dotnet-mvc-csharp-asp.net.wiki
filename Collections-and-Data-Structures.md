@@ -109,6 +109,33 @@ Console.WriteLine(dict[1]); //returns One
 Console.WriteLine(dict[2]); //returns Two
 ````
 
+If you are trying to use a generic Dictionary in C# like you would use an associative array in another language:
+```csharp
+foreach(var item in myDictionary)
+{
+  foo(item.Key);
+  bar(item.Value);
+}
+```
+
+Or, if you only need to iterate over the collection of keys, use
+
+```csharp
+foreach(var item in myDictionary.Keys)
+{
+  foo(item);
+}
+```
+
+And lastly, if you're only interested in the values:
+
+```csharp
+foreach(var item in myDictionary.Values)
+{
+  foo(item);
+}
+```
+
 ### Removing Elements
 ```csharp
 dict.Remove(1); // removes the item which has 1 as a key
