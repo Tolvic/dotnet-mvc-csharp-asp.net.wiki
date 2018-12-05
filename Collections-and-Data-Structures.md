@@ -131,5 +131,14 @@ salmons.Add("sockeye");
 ```
 
 ### Adding Elements
+```csharp
+IList<string> strList = new List<string>();
+strList.Add("one");
+strList.Add("two");
+strList.Add("three");
+strList.Add("four");
+strList.Add("four");
+```
+
 ### Accessing Elements
 ### Removing Elements
