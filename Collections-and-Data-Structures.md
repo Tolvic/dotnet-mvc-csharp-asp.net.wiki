@@ -30,13 +30,17 @@ The immutable collection classes in the System.Collections.Immutable namespace (
 |A sorted collection|SortedList<TKey,TValue>|SortedList|ImmutableSortedDictionary<TKey,TValue> ImmutableSortedSet<T>|
 |A set for mathematical functions|HashSet<T> SortedSet<T>|No recommendation|ImmutableHashSet<T> ImmutableSortedSet<T>|
 
+# Key Collections and Data Structures
+The following are the main collections and data structures that you will probably need.
 
-# Namespace: system
+## Namespace: system
 
-## Array
+### Array
 Arrays are a fixed size collection that you can change the value stored at a given index.
 
-### Initialisation
+Arrays are the only item in this list that is not a collection. It belongs to system
+
+#### Initialisation
 ```csharp
 int[] scores = new int[4];
 
@@ -46,7 +50,7 @@ int[] scores = new int[] { 97, 92, 81, 60 };
 ```
 Note that the first method of initialising an array will be an array of four 0's.
 
-### Adding Elements
+#### Adding Elements
 The nature of arrays is that their length is immutable. You can't add or delete any of the array items. You can however set an element's value.
 
 ```csharp
@@ -57,7 +61,7 @@ scores[2] = 81;
 scores[3] = 60;
 ```
 
-### Accessing Elements
+#### Accessing Elements
 ```csharp
 int[] scores = new int[] { 97, 92, 81, 60 };
 
@@ -67,7 +71,7 @@ scores[2]; //returns 81
 scores[3]; //returns 60
 ```
 
-### Removing Elements
+#### Removing Elements
 The nature of arrays is that their length is immutable. You can't add or delete any of the array items. You can however set an elements value to 0 or "". 
 
 ```csharp
@@ -77,15 +81,15 @@ scores[1] = 0;
 
 ```
 
-# Namespace: System.Collections.Generic
-## Dictionary
+## Namespace: System.Collections.Generic
+### Dictionary
 Represents a collection of key/value pairs that are organised based on the key. The order in which the items are returned is undefined. 
 
 **When order is important use SortedDictionary.**
 
 OrderedDictionaries represents a collection of key/value pairs that are **sorted on the key**.
 
-### Initialisation
+#### Initialisation
 ```csharp
 IDictionary<int, string> dict = new Dictionary<int, string>();
 
@@ -99,7 +103,7 @@ IDictionary<int, string> dict = new Dictionary<int, string>()
   };
 ```
 
-### Adding Elements
+#### Adding Elements
 ```csharp
 IDictionary<int, string> dict = new Dictionary<int, string>();
 dict.Add(1,"One");
@@ -107,7 +111,7 @@ dict.Add(2,"Two");
 dict.Add(3,"Three");
 ```
 
-### Accessing Elements
+#### Accessing Elements
 ```csharp
 Console.WriteLine(dict[1]); //returns One
 Console.WriteLine(dict[2]); //returns Two
@@ -140,7 +144,7 @@ foreach(var item in myDictionary.Values)
 }
 ```
 
-### Removing Elements
+#### Removing Elements
 ```csharp
 dict.Remove(1); // removes the item which has 1 as a key
 ```
