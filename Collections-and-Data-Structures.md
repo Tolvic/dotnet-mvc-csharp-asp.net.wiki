@@ -149,10 +149,10 @@ foreach(var item in myDictionary.Values)
 dict.Remove(1); // removes the item which has 1 as a key
 ```
 
-## List
+### List
 Represents a list of objects that can be accessed by index. Provides methods to search, sort, and modify lists.
 
-### Initialisation
+#### Initialisation
 ```csharp
 var salmons = new List<string> { "chinook", "coho", "pink", "sockeye" };  
 
@@ -165,7 +165,7 @@ salmons.Add("pink");
 salmons.Add("sockeye");  
 ```
 
-### Adding Elements
+#### Adding Elements
 ```csharp
 IList<string> strList = new List<string>();
 strList.Add("one");
@@ -175,7 +175,7 @@ strList.Add("four");
 strList.Add("four");
 ```
 
-### Accessing Elements
+#### Accessing Elements
 ```csharp
 IList<int> intList = new List<int>() { 10, 20, 30, 40 };
 
@@ -188,7 +188,7 @@ foreach (var item in intList){
 }
 ```
 
-### Removing Elements
+#### Removing Elements
 ```csharp
 IList<int> intList = new List<int>(){ 10, 20, 30, 40 };
 
