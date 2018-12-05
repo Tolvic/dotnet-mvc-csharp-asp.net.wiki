@@ -79,7 +79,11 @@ scores[1] = 0;
 
 # Namespace: System.Collections.Generic
 ## Dictionary
-Represents a collection of key/value pairs that are organized based on the key.
+Represents a collection of key/value pairs that are organised based on the key. The order in which the items are returned is undefined. 
+
+**When order is important use SortedDictionary.**
+
+OrderedDictionaries represents a collection of key/value pairs that are **sorted on the key**.
 
 ### Initialisation
 ```csharp
