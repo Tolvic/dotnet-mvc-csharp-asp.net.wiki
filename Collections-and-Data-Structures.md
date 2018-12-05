@@ -141,4 +141,23 @@ strList.Add("four");
 ```
 
 ### Accessing Elements
+```csharp
+IList<int> intList = new List<int>() { 10, 20, 30, 40 };
+
+int elem = intList[1]; // returns 20
+
+\\ or
+
+foreach (var item in intList){
+    Console.WriteLine(item);
+}
+```
+
 ### Removing Elements
+```csharp
+IList<int> intList = new List<int>(){ 10, 20, 30, 40 };
+
+intList.Remove(10); // removes the 10 from a list
+
+intList.RemoveAt(2); //removes the 3rd element (index starts from 0)
+```
