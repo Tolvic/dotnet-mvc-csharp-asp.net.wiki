@@ -1,0 +1,51 @@
+Similar data can often be handled more efficiently when stored and manipulated as a collection. You can use the System.Array class or the classes in the System.Collections, System.Collections.Generic, System.Collections.Concurrent, System.Collections.Immutable namespaces to add, remove, and modify either individual elements or a range of elements in a collection.
+
+***
+**If at all possible, use generics.**
+***
+
+There are two main types of collections; generic collections and non-generic collections. 
+
+Generic collections were added in the .NET Framework 2.0 and provide collections that are type-safe at compile time. Because of this several generic collection types are duplicates of non-generic collections. For instance:
+* List is a generic implementation of ArrayList.
+* Dictionary is a generic implementation of Hashtable
+
+Generic collections:
+* Offer better performance. 
+* Accept a type parameter when they are constructed 
+* Do not require that you cast to and from the Object type when you add or remove items from the collection. 
+
+Starting with the .NET Framework 4, the collections in the System.Collections.Concurrent namespace provide efficient thread-safe operations for accessing collection items from multiple threads. 
+
+The immutable collection classes in the System.Collections.Immutable namespace (NuGet package) are inherently thread-safe because operations are performed on a copy of the original collection and the original collection cannot be modified.
+
+|I want to…|Generic collection options|Non-generic collection options|Thread-safe or immutable collection options|
+|--- |--- |--- |--- |
+|Store items as key/value pairs for quick look-up by key|Dictionary<TKey,TValue>|Hashtable (A collection of key/value pairs that are organized based on the hash code of the key.)|ConcurrentDictionary<TKey,TValue> ReadOnlyDictionary<TKey,TValue> ImmutableDictionary<TKey,TValue>|
+|Access items by index|List<T>|Array ArrayList|ImmutableList<T> ImmutableArray|
+|Use items first-in-first-out (FIFO)|Queue<T>|Queue|ConcurrentQueue<T> ImmutableQueue<T>|
+|Use data Last-In-First-Out (LIFO)|Stack<T>|Stack|ConcurrentStack<T> ImmutableStack<T>|
+|Access items sequentially|LinkedList<T>|No recommendation|No recommendation|
+|Receive notifications when items are removed or added to the collection. (implements INotifyPropertyChanged and INotifyCollectionChanged)|ObservableCollection<T>|No recommendation|No recommendation|
+|A sorted collection|SortedList<TKey,TValue>|SortedList|ImmutableSortedDictionary<TKey,TValue> ImmutableSortedSet<T>|
+|A set for mathematical functions|HashSet<T> SortedSet<T>|No recommendation|ImmutableHashSet<T> ImmutableSortedSet<T>|
+
+
+# Namespace: system
+
+## Array
+Arrays are a fixed size collection that you can change the value stored at a given index.
+```csharp
+int[] scores = new int[] { 97, 92, 81, 60 };
+```
+
+# Namespace: System.Collections.Generic
+## Dictionary
+```csharp
+IDictionary<int, string> dict = new Dictionary<int, string>()
+  {
+      {1,"One"},
+      {2, "Two"},
+      {3,"Three"}
+  };
+```
