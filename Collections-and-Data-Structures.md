@@ -41,11 +41,52 @@ int[] scores = new int[] { 97, 92, 81, 60 };
 
 # Namespace: System.Collections.Generic
 ## Dictionary
+Represents a collection of key/value pairs that are organized based on the key.
+
+### Initialisation and adding elements
 ```csharp
+IDictionary<int, string> dict = new Dictionary<int, string>();
+
+// or
+
 IDictionary<int, string> dict = new Dictionary<int, string>()
   {
       {1,"One"},
       {2, "Two"},
       {3,"Three"}
   };
+```
+
+### Adding Elements
+```csharp
+IDictionary<int, string> dict = new Dictionary<int, string>();
+dict.Add(1,"One");
+dict.Add(2,"Two");
+dict.Add(3,"Three");
+```
+
+### Accessing Elements
+```csharp
+Console.WriteLine(dict[1]); //returns One
+Console.WriteLine(dict[2]); // returns Two
+````
+
+### Removing Elements
+```csharp
+dict.Remove(1); // removes the item which has 1 as a key
+```
+
+## List
+Represents a list of objects that can be accessed by index. Provides methods to search, sort, and modify lists.
+
+```csharp
+var salmons = new List<string> { "chinook", "coho", "pink", "sockeye" };  
+
+//or
+
+var salmons = new List<string>();  
+salmons.Add("chinook");  
+salmons.Add("coho");  
+salmons.Add("pink");  
+salmons.Add("sockeye");  
 ```
