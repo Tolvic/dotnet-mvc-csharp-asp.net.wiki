@@ -1,4 +1,6 @@
-[ASP.net core files](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Core-Files)
+ASP.net Fundamentals
+* Core concepts
+* [Core files](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Core-Files)
 
 Project Setup
 * [ASP.net web app MVC](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
