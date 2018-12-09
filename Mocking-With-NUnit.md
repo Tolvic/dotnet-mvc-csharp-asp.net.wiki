@@ -40,10 +40,15 @@ Mocks are used to validate that the interactions between objects behave as expec
 
 
 # Mocks Vs. Stubs
-Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. There’s a good article by Martin Fowler about mocks and stubs:http://martinfowler.com/articles/mocksArentStubs.html.
+Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. 
 
+
+***
 
 The most popular mocking framework is Moq: https://github.com/Moq/moq4
+
+
+This is an example of Moq being used to double Database connections created using Entity framework
 
 
 
