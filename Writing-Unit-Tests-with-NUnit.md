@@ -287,7 +287,7 @@ Assert.That(result, Does.Match("a*g"));
 Assert.That(result, Does.Not.Match("m*n"));
 ```
 
-### Collection Constraints
+## Collection Constraints
 All Items Examples
 
 ```csharp
@@ -383,7 +383,7 @@ int[] array2 = { 3, 4 };
 Assert.That(array2, Is.SubsetOf(array));
 ```
 
-### Conditional Constraints
+## Conditional Constraints
 Null Constraint Examples:
 
 ```csharp
@@ -406,7 +406,7 @@ Empty Constraint Example:
 Assert.That(array, Is.Empty);
 ```
 
-### Compound Constraints
+## Compound Constraints
 AND constraint example:
 
 ```csharp
@@ -425,7 +425,7 @@ NOT example:
 Assert.That(result, Is.Not.EqualTo(7));
 ```
 
-### Directory / File Constraints:
+## Directory / File Constraints:
 
 File or Directory exists:
 
@@ -449,7 +449,7 @@ Empty Directory. Is.Empty returns true when directory has no files.
 Assert.That(new DirectoryInfo(path), Is.Empty);
 ```
 
-### Type / Reference Constraints:
+## Type / Reference Constraints:
 
 Instance of example:
 
@@ -472,7 +472,7 @@ Assignable to another Type. For e.g. interface to implemented class.
 Assert.That(emp, Is.AssignableTo<Employee>());
 ```
 
-### Exceptions Constraints
+## Exceptions Constraints
 
 Is Exception Throws By Method:
 
