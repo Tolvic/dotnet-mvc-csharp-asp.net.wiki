@@ -39,7 +39,7 @@ Stubs provide canned answers to calls made during the test
 Mocks are used to validate that the interactions between objects behave as expected.
 
 
-## Mocks Vs. Stubs
+# Mocks Vs. Stubs
 Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. There’s a good article by Martin Fowler about mocks and stubs:http://martinfowler.com/articles/mocksArentStubs.html.
 
 
