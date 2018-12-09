@@ -67,7 +67,7 @@ We can solve the above scenarios using the TestFixtureSetUp and the TestFixtureT
 
 TestFixtureSetUp is a code which gets executed before the execution of any test, and the TestFixtureTearDown is a piece of code which gets executed after execution of all the tests.
 
-In the tests below we have two tests. In each we need an object of the Calculator class before execution and we need to dispose of them after execution of all of the tests. We can accomplish this with setup and teardown.
+In the tests below we have two tests. In each we need an object of the SUT Calculator class before execution and we need to dispose of them after execution of all of the tests. We can accomplish this with setup and teardown.
 
 
 ```csharp
@@ -110,6 +110,11 @@ namespace Calculator.Tests
 }
 ```
 
+In the above, note:
+1. There is a method attributed with [TestFixtureSetUp]. This method will be executed before the execution of any test. We are creating an object of the SUT Calculator inside this method such that the created instance will be available to all the tests.
+2. There is a method attributed with [TestFixtureTearDown]. This function will be executed after the execution of all the tests. We are disposing the object of SUT Calculator inside this function.
+
+ 
 
 # How to run tests
 ## Command Line
