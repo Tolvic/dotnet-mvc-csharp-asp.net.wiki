@@ -68,7 +68,7 @@ When you open the root solution, you should now see your project and test projec
 * [Setting up a ASP.net project](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
 
 ## Further Reading 
-* [Set up unit tests using NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
+* [Writing Unit Tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Writing-Unit-Tests-with-NUnit)
 
 
 ## Useful Resources
