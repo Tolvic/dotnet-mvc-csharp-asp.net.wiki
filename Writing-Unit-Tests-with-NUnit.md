@@ -143,17 +143,66 @@ NUnit provides a new Constraint Model to improve the test method readability. In
 That method apply a constraint to actual value. If constraint is satisfied the our test case is succeed else failed.
 
 Below are helper classes to provide a constraint to assert method.
-* Is
-* Has
-* Contains
-* Does
-* Throws
+* ```Is```
+* ```Has```
+* ```Contains```
+* ```Does```
+* ```Throws```
 
+For example:
 ```chsarp
 Assume.That(myString, Is.EqualTo("Hello"));
 ```
 
-For examples
+Constraints can be divided into eight categories:
+1. Comparison
+    * Equal
+    * Not Equal
+    * Greater Than
+    * Less Than
+    * Ranges
+2. String
+    * Equals and Ignore Case
+    * Sub string
+    * Empty
+    * Starts With / Ends With
+    * Regex
+3. Collection
+    * All Items 
+        * Not Null
+        * All Greater Than
+        * All Less Than
+        * Instance Of
+    * No Items
+    * Exactly n Items
+    * Unique Items
+    * Contains
+    * Ordered
+        * Ascending
+        * Descending
+        * By Single Property
+        * Multiple Properties
+    * Superset/Subset
+4. Conditional
+    * Null
+    * Boolean (True / False)
+    * Empty
+5. Compound
+    * And
+    * Not
+    * Or
+6. Directory/File
+    * File or Directory Exits
+    * Same Path
+    * Empty Directory
+7. Type/Reference
+    * Instance Of
+    * Same Type
+    * Assignable to another Type
+8. Exceptions
+    * Is Exception throws
+    * Expected Exception
+    * Exception Message Comparison
 
 # How to run tests
 ## Command Line
