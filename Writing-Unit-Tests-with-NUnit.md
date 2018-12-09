@@ -137,6 +137,34 @@ In the above, note:
 1. There is a method attributed with [TestFixtureSetUp]. This method will be executed before the execution of any test. We are creating an object of the SUT Calculator inside this method such that the created instance will be available to all the tests.
 2. There is a method attributed with [TestFixtureTearDown]. This function will be executed after the execution of all the tests. We are disposing the object of SUT Calculator inside this function.
 
+## Test Exception
+When we expect our test to raise an exception, use NUnit’s ```[ExpectedException]``` attribute.
+
+For example. the following EncodePassword method throws an exception if the password is empty:
+
+```csharp
+public string EncodePassword(string password) 
+{
+   if (password==null || password.Length==0) 
+   {
+      throw new ValidationException("Password is empty");
+   }
+   // do the encoding
+   return encoded_password;
+}
+```
+
+We expect our test to throw ValidationException with the “Password is empty” error message. The following shows an example of how to test exceptions:
+
+```csharp
+[Test]
+[ExpectedException(ValidationException,"Password is empty")]
+public void Encoding ()
+{
+    authenticator.EncodePassword(null);
+}
+```
+
 # Assertions
 NUnit provides a new Constraint Model to improve the test method readability. In constraint model, we use a single method ```That``` and specify constraints to check our expected response.
 
@@ -506,9 +534,13 @@ The ```dotnet test``` command runs a build for the main project and then for the
 
 
 
+# Further Information
+## Next Steps
+Mocking with NUnit
+## Previous Steps
+[Setting up Nunit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
 
-
-
-
+## Useful Resources:
+[Unit-Test Patterns for .NET – Part I](https://www.typemock.com/unit-test-patterns-for-net-part-i/)
 
 
