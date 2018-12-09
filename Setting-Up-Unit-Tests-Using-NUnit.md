@@ -69,6 +69,7 @@ When you open the root solution, you should now see your project and test projec
 
 ## Related Pages
 * [Writing Unit Tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Writing-Unit-Tests-with-NUnit)
+* [Mocking with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Mocking-With-NUnit)
 
 
 ## Useful Resources
