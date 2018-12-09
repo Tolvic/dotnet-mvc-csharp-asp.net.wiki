@@ -536,11 +536,11 @@ The ```dotnet test``` command runs a build for the main project and then for the
 
 # Further Information
 ## Next Steps
-Mocking with NUnit
+* [Mocking with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Mocking-With-NUnit)
 ## Previous Steps
-[Setting up Nunit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
+* [Setting up Nunit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
 
 ## Useful Resources:
-[Unit-Test Patterns for .NET – Part I](https://www.typemock.com/unit-test-patterns-for-net-part-i/)
+* [Unit-Test Patterns for .NET – Part I](https://www.typemock.com/unit-test-patterns-for-net-part-i/)
 
 
