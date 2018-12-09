@@ -290,61 +290,76 @@ Assert.That(result, Does.Not.Match("m*n"));
 ### Collection Constraints
 All Items Examples
 
-1
+```csharp
 int[] array = new int[] { 1, 2, 3, 4, 5 };
+```
+
 Not Null Example
 
-1
+```csharp
 Assert.That(array, Is.All.Not.Null);
+```
+
 All Greater Than Example
 
-1
+```csharp
 Assert.That(array, Is.All.GreaterThan(0));
-All Less Than Example
+```
 
-1
+All Less Than Example:
+
+```csharp
 Assert.That(array, Is.All.LessThan(10));
-Instance Of Example
+```
 
-1
+Instance Of Example:
+
+```csharp
 Assert.That(array, Is.All.InstanceOf<Int32>());
-No Items Example
+```
 
-1
-2
+No Items Example:
+
+```csharp
 Assert.That(array, Is.Empty);
 Assert.That(array, Is.Not.Empty);
-Exactly n Items Example
+```
 
-1
+Exactly n Items Example:
+
+```csharp
 Assert.That(array, Has.Exactly(5).Items);
-Unique Items Example
+```
 
-1
+Unique Items Example:
+
+```csharp
 Assert.That(array, Is.Unique);
-Contains Item
+```
 
-1
+Contains Item:
+
+```csharp
 Assert.That(array, Contains.Item(4));
-Ordered Examples
+```
 
-Ascending
+Ordered Examples:
 
-1
+Ascending:
+
+```csharp
 Assert.That(array, Is.Ordered.Ascending);
-Descending
+```
 
-1
+Descending:
+
+```csharp:
 Assert.That(array, Is.Ordered.Descending);
-By Single Property
+```
 
-1
-2
-3
-4
-5
-6
-7
+By Single Property:
+
+```csharp
 List<Employee> employees = new List<Employee>();
 employees.Add(new Employee { Age = 32 });
 employees.Add(new Employee { Age = 49 });
@@ -352,103 +367,122 @@ employees.Add(new Employee { Age = 57 });
  
 Assert.That(employees, Is.Ordered.Ascending.By("Age"));
 Assert.That(employees, Is.Ordered.Descending.By("Age"));
-By Multiple Properties
+```
 
-1
+By Multiple Properties:
+
+```csharp
 Assert.That(employees, Is.Ordered.Ascending.By("Age").Then.Descending.By("Name"));
+```
+
 SuperSet / SubSet Examples
 
-1
-2
-3
+```csharp
 int[] array = new int[] { 1, 2, 3, 4, 5 };
 int[] array2 = { 3, 4 };
 Assert.That(array2, Is.SubsetOf(array));
-Conditional Constraints
-Null Constraint Examples
+```
 
-1
-2
+### Conditional Constraints
+Null Constraint Examples:
+
+```csharp
 Assert.That(array, Is.Null);
 Assert.That(array, Is.Not.Null);
+```
+
 Boolean (True / False)
 
-1
-2
-3
-4
+```csharp
 bool result = array.Length > 0;
 Assert.That(result, Is.True);
  
 Assert.That(result, Is.False);
-Empty Constraint Example
+```
 
-1
+Empty Constraint Example:
+
+```csharp
 Assert.That(array, Is.Empty);
-Compound Constraints
-AND constraint example
+```
 
-1
+Compound Constraints:
+AND constraint example:
+
+```csharp
 Assert.That(result, Is.GreaterThan(4).And.LessThan(10));
-OR example
+```
 
-1
+OR example:
+
+```csharp
 Assert.That(result, Is.LessThan(1).Or.GreaterThan(4));
-NOT example
+```
 
-1
+NOT example:
+
+```csharp
 Assert.That(result, Is.Not.EqualTo(7));
-Directory / File Constraints
-File or Directory exists.
+```
 
-1
-2
-3
-4
-5
+Directory / File Constraints:
+
+File or Directory exists.:
+
+```csharp
 Assert.That(new FileInfo(path), Does.Exist);
 Assert.That(new FileInfo(path), Does.Not.Exist);
  
 Assert.That(new DirectoryInfo(path), Does.Exist);
 Assert.That(new DirectoryInfo(path), Does.Not.Exist);
-Same Path Example
+```
 
-1
+Same Path Example:
+
+```csharp
 Assert.That(path, Is.SamePath(@"c:\documents\imp1").IgnoreCase);
+```
+
 Empty Directory. Is.Empty returns true when directory has no files.
 
-1
+```csharp
 Assert.That(new DirectoryInfo(path), Is.Empty);
-Type / Reference Constraints
-Instance of example
+```
 
-1
-2
-3
-4
+Type / Reference Constraints:
+
+Instance of example:
+
+```csharp
 IEmployee emp = new Employee();
  
 Assert.That(emp, Is.InstanceOf<IEmployee>());
 Assert.That(emp, Is.Not.InstanceOf<string>());
-Exact Same Type Constraint
+```
 
-1
+Exact Same Type Constraint:
+
+```csharp
 Assert.That(emp, Is.TypeOf<Employee>());
+```
+
 Assignable to another Type. For e.g. interface to implemented class.
 
-1
+```csharp
 Assert.That(emp, Is.AssignableTo<Employee>());
-Exceptions Constraints
-Is Exception Throws By Method
+```
 
-1
-2
-3
-4
+Exceptions Constraints:
+
+Is Exception Throws By Method:
+
+```csharp
 IEmployee emp = new Employee();
 emp.Age = 0;
  
 Assert.That(emp.IsSeniorCitizen(), Throws.Exception);
+```
+
 Expected / Same Type Exception
 
 1
