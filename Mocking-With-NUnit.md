@@ -1,0 +1,1 @@
+Mock objects are objects that replace the real objects and return hard-coded values. This helps test the class in isolation.
