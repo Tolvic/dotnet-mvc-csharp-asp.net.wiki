@@ -1,4 +1,5 @@
 # Example Test
+The below is an example of a unit tests that tests whether the method IsPrime, (from the class PrimeServices which is stored on the namespace Prime.Services) returns false when 1 is passed into it.
 
 ```csharp
 using NUnit.Framework;
@@ -24,20 +25,6 @@ namespace Prime.UnitTests.Services
             Assert.IsFalse(result, "1 should not be prime");
         }
     }
-}
-```
-
-Your test fails. You haven't created the implementation yet. 
-
-9. Make this test pass by writing the simplest code in the PrimeService class that works:
-```csharp
-public bool IsPrime(int candidate)
-{
-    if (candidate == 1)
-    {
-        return false;
-    }
-    throw new NotImplementedException("Please create a test first");
 }
 ```
 
