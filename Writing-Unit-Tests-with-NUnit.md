@@ -56,6 +56,29 @@ public void ReturnFalseGivenValuesLessThan2(int value)
 }
 ```
 
+In the above example, we have fixed the result to false. But by using ExpectedResult property, we can also specify different results for different parameters. Below is the example:
+
+
+
+```csharp
+[TestCase(29, ExpectedResult = false)]
+[TestCase(0, ExpectedResult = false)]
+[TestCase(60, ExpectedResult = true)]
+[TestCase(80, ExpectedResult = true)]
+[TestCase(90, ExpectedResult = true)]
+public bool When_AgeGreaterAndEqualTo60_Expects_IsSeniorCitizeAsTrue(int age)
+{
+    Employee emp = new Employee();
+    emp.Age = age;
+ 
+    bool result = emp.IsSeniorCitizen();
+ 
+    return result;
+}
+```
+
+In this example, we change the return type of method to bool data type and also change the last line of test case method to return statement. In the parameters, we specify the ExpectedResult as bool data type matching return type of test method.
+
 ## TestFixtureSetUp and TestFixtureTearDown
 All objects required for a test should be created before execution of any test. Other scenarios could be:
 1. Create a database connection before execution of the first test
