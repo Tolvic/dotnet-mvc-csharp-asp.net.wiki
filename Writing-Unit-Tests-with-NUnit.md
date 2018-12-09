@@ -58,15 +58,57 @@ public void ReturnFalseGivenValuesLessThan2(int value)
 
 ## TestFixtureSetUp and TestFixtureTearDown
 All objects required for a test should be created before execution of any test. Other scenarios could be:
-1.       Create a database connection before execution of the first test
+1. Create a database connection before execution of the first test
+2. Create an instance of a particular object before execution of the first test
+3. Delete all connection to the database after execution of all the tests
+4. Delete a particular file from the system before execution of any test
 
-2.       Create an instance of a particular object before execution of the first test
+We can solve the above scenarios using the TestFixtureSetUp and the TestFixtureTearDown. 
 
-3.       Delete all connection to the database after execution of all the tests
+TestFixtureSetUp is a code which gets executed before the execution of any test, and the TestFixtureTearDown is a piece of code which gets executed after execution of all the tests.
 
-4.       Delete a particular file from the system before execution of any test
+In the tests below we have two tests. In each we need an object of the Calculator class before execution and we need to dispose of them after execution of all of the tests. We can accomplish this with setup and teardown.
 
-We can solve the above scenarios using the TestFixtureSetUp and the TestFixtureTearDown. TestFixtureSetUp is a code which gets executed before the execution of any test, and the TestFixtureTearDown is a piece of code which gets executed after execution of all the tests.
+
+```csharp
+using NUnit.Framework;
+ 
+namespace Calculator.Tests
+{
+ 
+   [TestFixture]
+   public class CalculatorTest
+    {
+       ICalculator sut;
+       [TestFixtureSetUp]
+       public void TestSetup()
+       {
+           sut = new Calculator();
+       }
+       [Test]
+       public void ShouldAddTwoNumbers()
+       {
+          
+           int expectedResult = sut.Add(7, 8);
+           Assert.That(expectedResult, Is.EqualTo(15));
+       }
+       [Test]
+       public void ShouldMulTwoNumbers()
+       {
+        
+           int expectedResult = sut.Mul(7, 8);
+           Assert.That(expectedResult, Is.EqualTo(56));
+       }
+ 
+       [TestFixtureTearDown]
+       public void TestTearDown()
+       {
+           sut = null;
+       }
+ 
+    }
+}
+```
 
 
 # How to run tests
@@ -76,6 +118,8 @@ execute `dotnet test`
 The ```dotnet test``` command runs a build for the main project and then for the .Tests project. After building both projects, it runs the tests. 
 
 ```dotnet test``` starts the test runner using the unit test project you've created.
+
+
 
 
 
