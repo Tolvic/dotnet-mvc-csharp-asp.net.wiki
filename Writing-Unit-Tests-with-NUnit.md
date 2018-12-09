@@ -137,7 +137,23 @@ In the above, note:
 1. There is a method attributed with [TestFixtureSetUp]. This method will be executed before the execution of any test. We are creating an object of the SUT Calculator inside this method such that the created instance will be available to all the tests.
 2. There is a method attributed with [TestFixtureTearDown]. This function will be executed after the execution of all the tests. We are disposing the object of SUT Calculator inside this function.
 
- 
+# Assertions
+NUnit provides a new Constraint Model to improve the test method readability. In constraint model, we use a single method ```That``` and specify constraints to check our expected response.
+
+That method apply a constraint to actual value. If constraint is satisfied the our test case is succeed else failed.
+
+Below are helper classes to provide a constraint to assert method.
+* Is
+* Has
+* Contains
+* Does
+* Throws
+
+```chsarp
+Assume.That(myString, Is.EqualTo("Hello"));
+```
+
+For examples
 
 # How to run tests
 ## Command Line
