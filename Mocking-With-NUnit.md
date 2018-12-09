@@ -43,4 +43,7 @@ Mocks are used to validate that the interactions between objects behave as expec
 Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. There’s a good article by Martin Fowler about mocks and stubs:http://martinfowler.com/articles/mocksArentStubs.html.
 
 
+The most popular mocking framework is Moq: https://github.com/Moq/moq4
+
+
 
