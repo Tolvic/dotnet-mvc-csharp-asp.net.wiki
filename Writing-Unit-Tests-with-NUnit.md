@@ -36,7 +36,7 @@ The NUnit test runner contains the program entry point to run your tests.
 ## Test Fixture Attribute
 The `[TestFixture]` attribute denotes a class that contains unit tests. 
 
-## Test Attribute
+## TestAttribute
 The `[Test]` attribute indicates a method is a test method.
 
 ## TestCase Attribute
@@ -55,6 +55,18 @@ public void ReturnFalseGivenValuesLessThan2(int value)
     Assert.IsFalse(result, $"{value} should not be prime");
 }
 ```
+
+## TestFixtureSetUp and TestFixtureTearDown
+All objects required for a test should be created before execution of any test. Other scenarios could be:
+1.       Create a database connection before execution of the first test
+
+2.       Create an instance of a particular object before execution of the first test
+
+3.       Delete all connection to the database after execution of all the tests
+
+4.       Delete a particular file from the system before execution of any test
+
+We can solve the above scenarios using the TestFixtureSetUp and the TestFixtureTearDown. TestFixtureSetUp is a code which gets executed before the execution of any test, and the TestFixtureTearDown is a piece of code which gets executed after execution of all the tests.
 
 
 # How to run tests
