@@ -406,7 +406,7 @@ Empty Constraint Example:
 Assert.That(array, Is.Empty);
 ```
 
-Compound Constraints:
+### Compound Constraints
 AND constraint example:
 
 ```csharp
@@ -425,9 +425,9 @@ NOT example:
 Assert.That(result, Is.Not.EqualTo(7));
 ```
 
-Directory / File Constraints:
+### Directory / File Constraints:
 
-File or Directory exists.:
+File or Directory exists:
 
 ```csharp
 Assert.That(new FileInfo(path), Does.Exist);
@@ -449,7 +449,7 @@ Empty Directory. Is.Empty returns true when directory has no files.
 Assert.That(new DirectoryInfo(path), Is.Empty);
 ```
 
-Type / Reference Constraints:
+### Type / Reference Constraints:
 
 Instance of example:
 
@@ -472,7 +472,7 @@ Assignable to another Type. For e.g. interface to implemented class.
 Assert.That(emp, Is.AssignableTo<Employee>());
 ```
 
-Exceptions Constraints:
+### Exceptions Constraints
 
 Is Exception Throws By Method:
 
@@ -485,15 +485,16 @@ Assert.That(emp.IsSeniorCitizen(), Throws.Exception);
 
 Expected / Same Type Exception
 
-1
+```csharp
 Assert.That(emp.IsSeniorCitizen(), Throws.TypeOf<ArgumentException>());
-Exception Message Comparison
+```
 
-1
-2
+Exception Message Comparison:
+
+```csharp
 Exception ex = Assert.Throws<ArgumentException>(() => emp.IsSeniorCitizen());
 Assert.That(ex.Message, Is.EqualTo("Age can not 0."));
-
+```
 
 # How to run tests
 ## Command Line
