@@ -18,12 +18,6 @@ This code contains no real business functionality; it is hard coded to return 5.
 # Mocks
 Mock objects are objects that replace the real objects and return hard-coded values. This helps test the class in isolation.
 
-Stubs provide canned answers to calls made during the test
-
-Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. There’s a good article by Martin Fowler about mocks and stubs:http://martinfowler.com/articles/mocksArentStubs.html.
-
-Mocks are used to validate that the interactions between objects behave as expected.
-
 Mock objects can be used in the following cases:
 * The real object has a nondeterministic behavior (it produces unpredictable results, like a date or the current weather temperature)
 * The real object is difficult to set up
@@ -38,3 +32,15 @@ The three key steps to using mock objects for testing are:
 1. Use an interface to describe the object.
 2. Implement the interface for production code.
 3. Implement the interface in a mock object for testing.
+
+# Stubs
+Stubs provide canned answers to calls made during the test
+
+Mocks are used to validate that the interactions between objects behave as expected.
+
+
+## Mocks Vs. Stubs
+Stubs are typically used to stub out objects that are expensive to create or manipulate, whereas mocks are used to test interactions between classes. This is a major difference. There’s a good article by Martin Fowler about mocks and stubs:http://martinfowler.com/articles/mocksArentStubs.html.
+
+
+
