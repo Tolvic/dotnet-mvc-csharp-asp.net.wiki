@@ -50,5 +50,7 @@ The most popular mocking framework is Moq: https://github.com/Moq/moq4
 
 This is an example of Moq being used to double Database connections created using Entity framework
 
+https://docs.microsoft.com/en-us/ef/ef6/fundamentals/testing/mockin
+
 
 
