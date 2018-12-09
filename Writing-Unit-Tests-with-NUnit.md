@@ -204,6 +204,263 @@ Constraints can be divided into eight categories:
     * Expected Exception
     * Exception Message Comparison
 
+
+## Comparison Constraints
+
+Equal Constraint Example:
+
+```csharp
+Assert.That(result, Is.EqualTo(5));
+````
+
+Not Equal Constraint Example:
+
+```csharp
+Assert.That(result, Is.Not.EqualTo(7));
+```
+
+Greater Than Constraint Example:
+
+```csharp
+Assert.That(result, Is.GreaterThan(2));
+Assert.That(result, Is.GreaterThanOrEqualTo(5));
+```
+
+Less Than Constraint Example:
+
+```csharp
+Assert.That(result, Is.LessThan(9));
+Assert.That(result, Is.LessThanOrEqualTo(5));
+```
+
+Ranges Example:
+
+```csharp
+Assert.That(result, Is.InRange(5, 10));
+```
+
+## String Constraints
+
+String Equal / Not Equal Constraint Example:
+
+```csharp
+Assert.That(result, Is.EqualTo("abcdefg"));
+Assert.That(result, Is.Not.EqualTo("mnop"));
+```
+
+String Equal Ignore Case Example:
+
+```csharp
+Assert.That(result, Is.EqualTo("ABCDEFG").IgnoreCase);
+```
+
+Substring Constraint Example:
+
+```csharp
+Assert.That(result, Does.Contain("def").IgnoreCase);
+Assert.That(result, Does.Not.Contain("igk").IgnoreCase);
+```
+
+Empty Example:
+
+```csharp
+sert.That(result, Is.Empty);
+Assert.That(result, Is.Not.Empty);
+````
+
+Starts With / Ends With Examples:
+
+```csharp
+Assert.That(result, Does.StartWith("abc"));
+Assert.That(result, Does.Not.StartWith("efg"));
+ 
+Assert.That(result, Does.EndWith("efg"));
+Assert.That(result, Does.Not.EndWith("mno"));
+```
+
+Regex Constraint Example:
+
+```csharp
+string result = "abcdefg";
+ 
+Assert.That(result, Does.Match("a*g"));
+Assert.That(result, Does.Not.Match("m*n"));
+```
+
+### Collection Constraints
+All Items Examples
+
+1
+int[] array = new int[] { 1, 2, 3, 4, 5 };
+Not Null Example
+
+1
+Assert.That(array, Is.All.Not.Null);
+All Greater Than Example
+
+1
+Assert.That(array, Is.All.GreaterThan(0));
+All Less Than Example
+
+1
+Assert.That(array, Is.All.LessThan(10));
+Instance Of Example
+
+1
+Assert.That(array, Is.All.InstanceOf<Int32>());
+No Items Example
+
+1
+2
+Assert.That(array, Is.Empty);
+Assert.That(array, Is.Not.Empty);
+Exactly n Items Example
+
+1
+Assert.That(array, Has.Exactly(5).Items);
+Unique Items Example
+
+1
+Assert.That(array, Is.Unique);
+Contains Item
+
+1
+Assert.That(array, Contains.Item(4));
+Ordered Examples
+
+Ascending
+
+1
+Assert.That(array, Is.Ordered.Ascending);
+Descending
+
+1
+Assert.That(array, Is.Ordered.Descending);
+By Single Property
+
+1
+2
+3
+4
+5
+6
+7
+List<Employee> employees = new List<Employee>();
+employees.Add(new Employee { Age = 32 });
+employees.Add(new Employee { Age = 49 });
+employees.Add(new Employee { Age = 57 });
+ 
+Assert.That(employees, Is.Ordered.Ascending.By("Age"));
+Assert.That(employees, Is.Ordered.Descending.By("Age"));
+By Multiple Properties
+
+1
+Assert.That(employees, Is.Ordered.Ascending.By("Age").Then.Descending.By("Name"));
+SuperSet / SubSet Examples
+
+1
+2
+3
+int[] array = new int[] { 1, 2, 3, 4, 5 };
+int[] array2 = { 3, 4 };
+Assert.That(array2, Is.SubsetOf(array));
+Conditional Constraints
+Null Constraint Examples
+
+1
+2
+Assert.That(array, Is.Null);
+Assert.That(array, Is.Not.Null);
+Boolean (True / False)
+
+1
+2
+3
+4
+bool result = array.Length > 0;
+Assert.That(result, Is.True);
+ 
+Assert.That(result, Is.False);
+Empty Constraint Example
+
+1
+Assert.That(array, Is.Empty);
+Compound Constraints
+AND constraint example
+
+1
+Assert.That(result, Is.GreaterThan(4).And.LessThan(10));
+OR example
+
+1
+Assert.That(result, Is.LessThan(1).Or.GreaterThan(4));
+NOT example
+
+1
+Assert.That(result, Is.Not.EqualTo(7));
+Directory / File Constraints
+File or Directory exists.
+
+1
+2
+3
+4
+5
+Assert.That(new FileInfo(path), Does.Exist);
+Assert.That(new FileInfo(path), Does.Not.Exist);
+ 
+Assert.That(new DirectoryInfo(path), Does.Exist);
+Assert.That(new DirectoryInfo(path), Does.Not.Exist);
+Same Path Example
+
+1
+Assert.That(path, Is.SamePath(@"c:\documents\imp1").IgnoreCase);
+Empty Directory. Is.Empty returns true when directory has no files.
+
+1
+Assert.That(new DirectoryInfo(path), Is.Empty);
+Type / Reference Constraints
+Instance of example
+
+1
+2
+3
+4
+IEmployee emp = new Employee();
+ 
+Assert.That(emp, Is.InstanceOf<IEmployee>());
+Assert.That(emp, Is.Not.InstanceOf<string>());
+Exact Same Type Constraint
+
+1
+Assert.That(emp, Is.TypeOf<Employee>());
+Assignable to another Type. For e.g. interface to implemented class.
+
+1
+Assert.That(emp, Is.AssignableTo<Employee>());
+Exceptions Constraints
+Is Exception Throws By Method
+
+1
+2
+3
+4
+IEmployee emp = new Employee();
+emp.Age = 0;
+ 
+Assert.That(emp.IsSeniorCitizen(), Throws.Exception);
+Expected / Same Type Exception
+
+1
+Assert.That(emp.IsSeniorCitizen(), Throws.TypeOf<ArgumentException>());
+Exception Message Comparison
+
+1
+2
+Exception ex = Assert.Throws<ArgumentException>(() => emp.IsSeniorCitizen());
+Assert.That(ex.Message, Is.EqualTo("Age can not 0."));
+
+
 # How to run tests
 ## Command Line
 execute `dotnet test`
