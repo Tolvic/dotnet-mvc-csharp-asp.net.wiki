@@ -1,3 +1,18 @@
+# General Notes on Unit Tests
+There are three types of unit tests:
+
+1. Output Verification - the outputs of a method are verified to be correct.
+2. State Verification - the state of global objects which are not outputs of the method under test are verified to be correct.
+3. Collaborator Verification - objects that the method under test interacts with are verified to ensure they have been used correctly.
+
+Valuable Unit tests have:
+* high chance of catching an error
+* low chance of producing a false positive
+* fast feedback
+* low maintenance cost
+
+Output verification provides the most valuable unit tests. State verification tests should only access the change of state through the public API otherwise it will  be relying on implementation details which will drive up the maintenance cost. Collaborator verification tests often involve checking that a particular method is called on an object which has been mocked. This has a higher maintenance cost as the test is confirming an implementation detail. It is better to confirm the change of state rather than the method call changing the state.
+
 # Example Test
 The below is an example of a unit tests that tests whether the method IsPrime, (from the class PrimeServices which is stored on the namespace Prime.Services) returns false when 1 is passed into it.
 
