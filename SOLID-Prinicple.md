@@ -1,4 +1,4 @@
 
 # Further Information
 ## Related Articles
-The Boy Scout Principle
+[Boy Scout Rule](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Boy-Scout-Rule)
