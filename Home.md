@@ -1,6 +1,6 @@
 Coding Principles and Best Practices
 * [Boy Scout Rule](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Boy-Scout-Rule)
-* SOLID Priciple
+* [SOLID Principle](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/SOLID-Prinicple)
 
 ASP.net Fundamentals
 * [Core concepts](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-Core-Concepts)
