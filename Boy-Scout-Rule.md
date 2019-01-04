@@ -9,7 +9,7 @@ When you modify a method, you take ownership of that method and should leave it 
 
 # Further Information
 ## Related Articles
-SOLID Principle
+[SOLID Principle](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/SOLID-Prinicple)
 
 ## Useful Resources
 * [Martin Fowler's Opportunistic Refactoring](https://martinfowler.com/bliki/OpportunisticRefactoring.html)
