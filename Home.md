@@ -1,3 +1,7 @@
+Coding Principles and Best Practices
+* Boy Scout Rule
+* Solid
+
 ASP.net Fundamentals
 * [Core concepts](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-Core-Concepts)
 * [Core files](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Core-Files)
