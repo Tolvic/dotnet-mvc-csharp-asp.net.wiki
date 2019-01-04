@@ -7,5 +7,9 @@ When you modify a method, you take ownership of that method and should leave it 
 * Ensure any unused database entries are deleted.
 * Ensure that any components that are no longer referenced are removed along with any associated tests - (the old version will still be recoverable from version control history).
 
-# Further Reading 
+# Further Information
+## Related Articles
+SOLID Principle
+
+## Useful Resources
 * [Martin Fowler's Opportunistic Refactoring](https://martinfowler.com/bliki/OpportunisticRefactoring.html)
