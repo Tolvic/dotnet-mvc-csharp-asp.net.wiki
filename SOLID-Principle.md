@@ -46,9 +46,9 @@ This makes your code easy to change; lower total cost of ownership and higher ma
 
 # Further Information
 ## Related Articles
-[Boy Scout Rule](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Boy-Scout-Rule)
+* [Boy Scout Rule](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Boy-Scout-Rule)
 
 ## Further Reading
-[SOLID Principles With Real World Examples](http://blog.gauffin.org/2012/05/solid-principles-with-real-world-examples/#.UfDe4W3m_gk) - simple intro to the concepts
-[SOLID Stepping Stones](https://www.codemag.com/article/1001061) - SOLID Software Development, One Step at a Time
-[Pablo's SOLID Software Development](https://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) - free eBook
+* [SOLID Principles With Real World Examples](http://blog.gauffin.org/2012/05/solid-principles-with-real-world-examples/#.UfDe4W3m_gk) - simple intro to the concepts
+* [SOLID Stepping Stones](https://www.codemag.com/article/1001061) - SOLID Software Development, One Step at a Time
+* Pablo's SOLID Software Development](https://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) - free eBook
