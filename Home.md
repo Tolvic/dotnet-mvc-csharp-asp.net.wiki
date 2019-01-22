@@ -16,7 +16,8 @@ Testing
 * Unit Tests
     * [NUnit Set up](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
     * [Writing unit tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Writing-Unit-Tests-with-NUnit)
-    * [Mocking with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Mocking-With-NUnit)
+    * [Mocking with NUnit (general priniciples)](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Mocking-With-NUnit)
+    * Mocking with NUnit (using the Moq framework
 
 
 Using Visual Studio
