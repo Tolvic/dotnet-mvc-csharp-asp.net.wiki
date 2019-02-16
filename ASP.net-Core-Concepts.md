@@ -1,4 +1,4 @@
-*[Solutions](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Solutions)
+* [Solutions](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Solutions)
 
 # Main function
 
