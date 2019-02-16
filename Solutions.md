@@ -5,3 +5,6 @@ The project and status information that pertain to the solution are stored in tw
 Related Pages
 * [Solution (.Sln) File](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Solution-File)
 * [Solution User Options (.Suo) File](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Solution-User-Options-File)
+
+# References
+* [Microsoft Visual Studio Docs - Solution](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/solutions)
