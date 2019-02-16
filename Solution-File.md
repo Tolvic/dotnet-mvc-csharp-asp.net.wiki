@@ -1,6 +1,8 @@
 A .sln file is a structure file used for organising projects. 
 
-It contains text-based information the environment uses to find and load the name-value parameters for the persisted data and the project VSPackages it references. When a user opens a solution, the environment cycles through the `preSolution`, `Project`, and `postSolution` information within the .sln file to load the solution, projects within the solution, and any persisted information attached to the solution.
+It contains text-based information the environment uses to find and load the name-value parameters for the persisted data and the project VSPackages it references. 
+
+When a user opens a solution, the environment cycles through the `preSolution`, `Project`, and `postSolution` information within the .sln file to load the solution, projects within the solution, and any persisted information attached to the solution.
 
 
 # Related Pages
