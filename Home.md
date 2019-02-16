@@ -22,8 +22,6 @@ Testing
 
 Using Visual Studio
 
-[Core Concepts](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Core-Concepts)
-
 [Syntax](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Learning-the-Language)
 * [Collections and Data Structures](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Collections-and-Data-Structures)
 
