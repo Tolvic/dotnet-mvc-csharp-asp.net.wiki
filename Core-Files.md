@@ -1,4 +1,4 @@
-* .sln
+* [Solution (.sln) File]()
 * .csproj
 * appsettings.json
 * appsettings.Development.json
