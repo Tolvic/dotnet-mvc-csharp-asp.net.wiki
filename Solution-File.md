@@ -11,5 +11,5 @@ It contains text-based information the environment uses to find and load the nam
 * [Program.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/program-file)
 * [startup.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/startup-file)
 
-#References
-* [https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/solution-dot-sln-file](Microsoft Visual Studio Docs - Solution File)
+# References
+* [Microsoft Visual Studio Docs - Solution File](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/solution-dot-sln-file)
