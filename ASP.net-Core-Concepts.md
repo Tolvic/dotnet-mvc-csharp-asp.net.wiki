@@ -1,3 +1,5 @@
+*[Solutions](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Solutions)
+
 # Main function
 
 The Main method is the entry point of a C# application. Note: Libraries and services do not require a Main method as an entry point. 
