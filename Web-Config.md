@@ -1,4 +1,4 @@
-**Note:** web.config has now been depreciated. ASP.NET Core no longer uses the Global.asax and web.config files that previous versions of ASP.NET utilised. Configuration itself can now be configured, as part of the application startup procedure described in Startup.cs.
+**Note:** web.config has now been depreciated. ASP.NET Core no longer uses the Global.asax and web.config files that previous versions of ASP.NET utilised. Configuration itself can now be configured, as part of the application startup procedure described in Startup.cs. Core projects will place configuration values in a JSON-formatted file, such as appsettings.json.
 ***
 
 
