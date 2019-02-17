@@ -22,7 +22,7 @@ Generally a website contains a single Web.config file stored inside the applicat
 * [appsettings.json](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/appsettings-json)
 * [appsettings.Development.json](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/appsettings-development-json)
 * [Program.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/program-file)
-* [startup.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/startup-fileW
+* [startup.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/startup-file)
 
 # Reference Material
 * [Microsoft IIS Administration- web.config](https://docs.microsoft.com/en-us/iis-administration/security/integrated/web.config)
