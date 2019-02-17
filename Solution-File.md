@@ -12,6 +12,7 @@ When a user opens a solution, the environment cycles through the `preSolution`, 
 * [appsettings.Development.json](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/appsettings-development-json)
 * [Program.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/program-file)
 * [startup.cs](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/startup-file)
+* [web.config](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/web-config)
 
 # References
 * [Microsoft Visual Studio Docs - Solution File](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/solution-dot-sln-file)
