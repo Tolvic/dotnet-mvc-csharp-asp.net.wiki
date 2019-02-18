@@ -1,4 +1,4 @@
-appsettings.json is use to write our connection strings or application specific settings.
+appsettings.json is used to write our connection strings or application specific settings.
 
 In a complex application, there are several constants that need to be used throughout an application. Such constants are stored in a single location, the appsettings.json file. 
 
