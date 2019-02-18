@@ -55,7 +55,7 @@ public class Startup
 ```
 
 Model:
-``csharp
+```csharp
 public class AppSettings
 {
     public string Version{ get; set; }
