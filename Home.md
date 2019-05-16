@@ -19,7 +19,7 @@ Testing
     * [Mocking with NUnit (general priniciples)](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Mocking-With-NUnit)
     * Mocking with NUnit (using the Moq framework
 * Functional Tests
-    * [Functional tests Set up](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Functional-Tests-Using-NUnit-And_Selenium)
+    * [Functional tests Set up](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Functional-Tests-Using-NUnit-And-Selenium)
 
 
 Using Visual Studio
