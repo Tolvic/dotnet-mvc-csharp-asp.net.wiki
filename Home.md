@@ -8,7 +8,7 @@ ASP.net Fundamentals
 
 Project Setup
 * [ASP.net web app MVC](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/ASP.net-MVC-Web-App-Project-Setup)
-* [gitignore](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/gitignore/
+* [gitignore](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/gitignore)
 * [Client Side Libraries](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/set-up-client-side-libraries)
 * [Unit tests with NUnit](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Setting-Up-Unit-Tests-Using-NUnit)
 * [Database Integration](https://github.com/Tolvic/dotnet-mvc-csharp-asp.net/wiki/Database-Set-Up)
